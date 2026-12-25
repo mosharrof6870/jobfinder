@@ -78172,5 +78172,455 @@
         "created_date": "2026-12-25T04:28:29.364374",
         "last_checked": "2026-12-25T04:28:29.364374",
         "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41455v1": {
+        "title": "Paper: WorldShop: Training-Free Scene Editing for Interactive World Models...",
+        "company": "PI/Author: Pinar Yanardag",
+        "link": "http://arxiv.org/abs/2612.41455v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41454v1": {
+        "title": "Paper: WAM Beats VLA on Most Tasks in a Controlled Comparison...",
+        "company": "PI/Author: Weihao Yu",
+        "link": "http://arxiv.org/abs/2612.41454v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41447v1": {
+        "title": "Paper: Strongly Language-Centric Causal World Models...",
+        "company": "PI/Author: Gordon Wetzstein",
+        "link": "http://arxiv.org/abs/2612.41447v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41437v1": {
+        "title": "Paper: RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators...",
+        "company": "PI/Author: Yu Wang",
+        "link": "http://arxiv.org/abs/2612.41437v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41435v1": {
+        "title": "Paper: Ramulus: A Multi-Agent System for Sustained Research, from First Idea ...",
+        "company": "PI/Author: Hu Ding",
+        "link": "http://arxiv.org/abs/2612.41435v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41432v1": {
+        "title": "Paper: Looped Weight-Space Programming: LLM-Written Transformers for Long Alg...",
+        "company": "PI/Author: Salman Khan",
+        "link": "http://arxiv.org/abs/2612.41432v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41428v1": {
+        "title": "Paper: MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolut...",
+        "company": "PI/Author: Soroosh Shahtalebi",
+        "link": "http://arxiv.org/abs/2612.41428v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41423v1": {
+        "title": "Paper: At the Edge of Medical Understanding: Benchmark for Prediction and Ins...",
+        "company": "PI/Author: Tom Hope",
+        "link": "http://arxiv.org/abs/2612.41423v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41408v1": {
+        "title": "Paper: Finite Groups have no Nontrivial Periodic Automorphism Towers...",
+        "company": "PI/Author: Hazel Mak",
+        "link": "http://arxiv.org/abs/2612.41408v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41406v1": {
+        "title": "Paper: Memory in the Last Place: Stored Records for Coding Agents with a Boun...",
+        "company": "PI/Author: Mehmet Iscan",
+        "link": "http://arxiv.org/abs/2612.41406v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41397v1": {
+        "title": "Paper: Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable...",
+        "company": "PI/Author: Chao Shen",
+        "link": "http://arxiv.org/abs/2612.41397v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41392v1": {
+        "title": "Paper: Waterproof River: An AI Tutor for Waterproof...",
+        "company": "PI/Author: Jim Portegies",
+        "link": "http://arxiv.org/abs/2612.41392v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41391v1": {
+        "title": "Paper: CoreCalc: A Core Sequent Calculus Tool...",
+        "company": "PI/Author: Jørgen Villadsen",
+        "link": "http://arxiv.org/abs/2612.41391v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41368v1": {
+        "title": "Paper: RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents...",
+        "company": "PI/Author: Tingting Gao",
+        "link": "http://arxiv.org/abs/2612.41368v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41344v1": {
+        "title": "Paper: DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal...",
+        "company": "PI/Author: Wenjun Zhou",
+        "link": "http://arxiv.org/abs/2612.41344v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41338v1": {
+        "title": "Paper: CDLM-Solver: Continuous Diffusion Language Models Can Generate One Tho...",
+        "company": "PI/Author: Jun S. Liu",
+        "link": "http://arxiv.org/abs/2612.41338v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41334v1": {
+        "title": "Paper: NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and ...",
+        "company": "PI/Author: Benyou Wang",
+        "link": "http://arxiv.org/abs/2612.41334v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41332v1": {
+        "title": "Paper: CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Profes...",
+        "company": "PI/Author: Shuai Bai",
+        "link": "http://arxiv.org/abs/2612.41332v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41318v1": {
+        "title": "Paper: A Progressively Compensated Linear Indexer for Sparse Attention...",
+        "company": "PI/Author: Zhicheng Zhao",
+        "link": "http://arxiv.org/abs/2612.41318v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41317v1": {
+        "title": "Paper: When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abs...",
+        "company": "PI/Author: Ramesh Krishnamaneni",
+        "link": "http://arxiv.org/abs/2612.41317v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41316v1": {
+        "title": "Paper: Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigi...",
+        "company": "PI/Author: Majid Jaberi-Douraki",
+        "link": "http://arxiv.org/abs/2612.41316v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41307v1": {
+        "title": "Paper: Fisher-Informed Neural Operators for PDE-Constrained Inversion...",
+        "company": "PI/Author: Felix Herrmann",
+        "link": "http://arxiv.org/abs/2612.41307v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41301v1": {
+        "title": "Paper: MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutio...",
+        "company": "PI/Author: Hanlong Liu",
+        "link": "http://arxiv.org/abs/2612.41301v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41298v1": {
+        "title": "Paper: Leveraging Generative Uncertainty Modeling for Distributionally Robust...",
+        "company": "PI/Author: Jianyi Yang",
+        "link": "http://arxiv.org/abs/2612.41298v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41297v1": {
+        "title": "Paper: A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked ...",
+        "company": "PI/Author: Piotr Skowron",
+        "link": "http://arxiv.org/abs/2612.41297v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41292v1": {
+        "title": "Paper: Beyond target-score optimization: safety-gated recursive self-improvem...",
+        "company": "PI/Author: Xiaofeng Yang",
+        "link": "http://arxiv.org/abs/2612.41292v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41291v1": {
+        "title": "Paper: 3DGameAgentBench: Evaluating Coding Agents under Changing Game Require...",
+        "company": "PI/Author: Youxin Jiang",
+        "link": "http://arxiv.org/abs/2612.41291v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41283v1": {
+        "title": "Paper: HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Visi...",
+        "company": "PI/Author: Guoqi Li",
+        "link": "http://arxiv.org/abs/2612.41283v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41278v1": {
+        "title": "Paper: RL4BEM: a Reinforcement Learning Framework for Building Energy Managem...",
+        "company": "PI/Author: Alberto Castellini",
+        "link": "http://arxiv.org/abs/2612.41278v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41276v1": {
+        "title": "Paper: Audit Starvation: When Budget-Constrained Oversight of LLM Agents Negl...",
+        "company": "PI/Author: Aymen Fakhreddine",
+        "link": "http://arxiv.org/abs/2612.41276v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41273v1": {
+        "title": "Paper: Self-Evolving Agentic Verification of Driving VLAs via Action-Level Pr...",
+        "company": "PI/Author: Abhishek Aich",
+        "link": "http://arxiv.org/abs/2612.41273v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41259v1": {
+        "title": "Paper: SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model...",
+        "company": "PI/Author: Ying Li",
+        "link": "http://arxiv.org/abs/2612.41259v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41246v1": {
+        "title": "Paper: Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interp...",
+        "company": "PI/Author: Nikhil Singh",
+        "link": "http://arxiv.org/abs/2612.41246v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41245v1": {
+        "title": "Paper: Reversing the Matthew Split in KV Retention...",
+        "company": "PI/Author: Zeyi Wen",
+        "link": "http://arxiv.org/abs/2612.41245v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41241v1": {
+        "title": "Paper: DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-T...",
+        "company": "PI/Author: Yancheng Yuan",
+        "link": "http://arxiv.org/abs/2612.41241v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41238v1": {
+        "title": "Paper: Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Foll...",
+        "company": "PI/Author: Cho-Jui Hsieh",
+        "link": "http://arxiv.org/abs/2612.41238v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41229v1": {
+        "title": "Paper: Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and...",
+        "company": "PI/Author: Jie Ying",
+        "link": "http://arxiv.org/abs/2612.41229v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41227v1": {
+        "title": "Paper: Parrot: Pareto-Guided Search for Compositional Perturbation Testing of...",
+        "company": "PI/Author: Alexandros Koliousis",
+        "link": "http://arxiv.org/abs/2612.41227v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41219v1": {
+        "title": "Paper: MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault d...",
+        "company": "PI/Author: Pengfei Chen",
+        "link": "http://arxiv.org/abs/2612.41219v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41209v1": {
+        "title": "Paper: AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipu...",
+        "company": "PI/Author: Xuanyi Li",
+        "link": "http://arxiv.org/abs/2612.41209v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41198v1": {
+        "title": "Paper: Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constr...",
+        "company": "PI/Author: Debabrota Basu",
+        "link": "http://arxiv.org/abs/2612.41198v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41181v1": {
+        "title": "Paper: When Should Robot-Use Agents Forget?...",
+        "company": "PI/Author: Hongwei Du",
+        "link": "http://arxiv.org/abs/2612.41181v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41160v1": {
+        "title": "Paper: Exploring Argumentative Knowledge in LLMs through Large-Scale Material...",
+        "company": "PI/Author: Doreen Straß",
+        "link": "http://arxiv.org/abs/2612.41160v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41156v1": {
+        "title": "Paper: Spatial World Model: Spatially Structured Latent Dynamics and Planning...",
+        "company": "PI/Author: Yezhou Yang",
+        "link": "http://arxiv.org/abs/2612.41156v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41143v1": {
+        "title": "Paper: Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Mo...",
+        "company": "PI/Author: Xiao Li",
+        "link": "http://arxiv.org/abs/2612.41143v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41139v1": {
+        "title": "Paper: Deslopper...",
+        "company": "PI/Author: Owais Makroo",
+        "link": "http://arxiv.org/abs/2612.41139v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41137v1": {
+        "title": "Paper: Shared Sparse Semantic IDs for Autoregressive and Parallel Generative ...",
+        "company": "PI/Author: Wei Zhang",
+        "link": "http://arxiv.org/abs/2612.41137v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41119v1": {
+        "title": "Paper: Post-hoc Pareto selection of trees for fairness-aware random forests...",
+        "company": "PI/Author: Sajid Siraj",
+        "link": "http://arxiv.org/abs/2612.41119v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41067v1": {
+        "title": "Paper: DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and D...",
+        "company": "PI/Author: Qiang Liu",
+        "link": "http://arxiv.org/abs/2612.41067v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
+    },
+    "http://arxiv.org/abs/2612.41065v1": {
+        "title": "Paper: Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video...",
+        "company": "PI/Author: Joey Tianyi Zhou",
+        "link": "http://arxiv.org/abs/2612.41065v1",
+        "source": "ArXiv Papers",
+        "created_date": "2026-12-25T12:59:49.873802",
+        "last_checked": "2026-12-25T12:59:49.873802",
+        "status": "active"
     }
 }
